@@ -26,14 +26,14 @@
     "posttest": "run-s build"
   },
   "dependencies": {
-    "@google-cloud/firestore": "^4.10.1",
+    "@google-cloud/firestore": "^9.0.0",
     "classnames": "^2.3.1",
     "date-fns": "^2.25.0",
     "fathom-client": "^3.0.0",
-    "got": "^11.8.2",
+    "got": "^15.1.0",
     "isomorphic-unfetch": "^3.1.0",
     "lqip-modern": "^1.2.0",
-    "next": "^11.1.2",
+    "next": "^15.5.21",
     "node-fetch": "^2.6.1",
     "notion-client": "^4.10.0",
     "notion-types": "^4.10.0",
